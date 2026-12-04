@@ -16,7 +16,7 @@ We keep the first k pieces to make an approximation of the image. This stores k(
 
 ## Results
 1. **Keeping more pieces gives a clearer image but uses more storage.** The camera image needed k = 21 to get 10% error or less, with a compression ratio of 12.18.
-   ![Error and compression ratio](figures/error_vs_ratio.png)
+   ![Error and compression ratio](figures/error_vs_ratio(1).png)
 
 2. **Even a small tilt can make compression harder.** Tilting the stripes by 5 degrees increased k from 1 to 69 for the same 5% error.
    ![Stripe angles and k](figures/angles.png)
@@ -43,6 +43,4 @@ We used ChatGPT for help understanding the code and results, fixing errors, orga
 Mashal Shami, Jerard Austin, and Nikki Le  
 MATH 344L, University of South Carolina, Fall 2026.
 
-## About
-Mashal Shami, Jerard Austin, and Nikki Le  
-MATH 344L, University of South Carolina, Fall 2026.
+
