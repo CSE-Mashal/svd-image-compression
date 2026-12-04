@@ -37,7 +37,7 @@ The image loads from `data/my_photo.png`, so you do not need to upload it yourse
 - C. Eckart and G. Young (1936), “The approximation of one matrix by another of lower rank,” Psychometrika 1, 211–218.
 
 ## Use of AI tools
-We used ChatGPT for help understanding the code and results, fixing errors, organizing the GitHub files.
+We used ChatGPT for help understanding the code and results, fixing errors, organizing the GitHub files and readme.
 
 ## About
 Mashal Shami, Jerard Austin, and Nikki Le  
